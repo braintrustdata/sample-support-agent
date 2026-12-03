@@ -17,7 +17,7 @@ def _chat():
 
     agent = Agent()
     try:
-        print("Northstar Goods support · fictional orders and simulated actions")
+        print("Sample support agent · fictional orders and simulated actions")
         print("Try: Please refund my backpack, order ORD-1001.")
         print("Type /new to reset the conversation and orders, or /quit to exit.")
         while True:

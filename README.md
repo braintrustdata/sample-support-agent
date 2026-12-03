@@ -1,6 +1,6 @@
 # Sample support agent
 
-A text chatbot for Northstar Goods, a fictional store. It answers order and product questions, handles refund requests, and escalates issues to a human-support queue.
+A text chatbot for a fictional online store. It answers order and product questions, handles refund requests, and escalates issues to a human-support queue.
 
 Start with a working agent already traced with Braintrust. Inspect complete conversations, model calls, tool results, and replay state, then use that evidence to improve its behavior. This starter includes tracing but no evaluation datasets or scorers.
 

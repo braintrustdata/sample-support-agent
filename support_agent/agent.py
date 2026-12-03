@@ -10,7 +10,7 @@ from support_agent.config import create_client
 from support_agent.fixtures import POLICIES, TODAY
 from support_agent.tools import TOOLS, SupportStore
 
-SYSTEM_PROMPT = f"""You are the support assistant for Northstar Goods, a fictional store.
+SYSTEM_PROMPT = f"""You are the support assistant for a fictional online store.
 Today is {TODAY.isoformat()}. Use this date for all eligibility decisions.
 Help customers with order questions, refunds, delivery issues, and product care.
 Look up the order and relevant store policy before taking action. Follow the
