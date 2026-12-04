@@ -25,7 +25,7 @@ class Agent:
     def __init__(self, *, client=None, model: str | None = None, metadata: dict | None = None):
         load_dotenv()
         self.client = client if client is not None else create_client()
-        self.model = model or os.getenv("MODEL", "gpt-6-luna")
+        self.model = model or os.getenv("MODEL", "gpt-5-mini")
         self.store = SupportStore()
         self.session_id = uuid4().hex
         self.history: list[dict] = []
