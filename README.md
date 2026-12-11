@@ -15,7 +15,7 @@ uv sync
 cp .env.example .env
 ```
 
-Set `OPENAI_API_KEY` and `BRAINTRUST_API_KEY` in `.env` to your own API keys. No credentials are included. Keep the file private and never commit it. The default model is `gpt-5-mini`; set `MODEL` to change it. Exported environment variables take precedence over `.env`.
+Set `OPENAI_API_KEY` and `BRAINTRUST_API_KEY` in `.env` to your own API keys. Keep the file private and never commit it. The default model is `gpt-6.1-terra`. If an existing `.env` pins an older model, update or remove its `MODEL` entry. You can set `MODEL` to choose a different model. Exported environment variables take precedence over `.env`.
 
 ## Chat with the agent
 
