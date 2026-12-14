@@ -1,8 +1,8 @@
 # Sample support agent
 
-A Python support agent for a fictional online store, with Braintrust tracing already configured. It answers order and product questions, handles refund requests, and escalates issues to a human-support queue.
+This repository contains the starter code for the [Fix a support agent with Braintrust](https://docs.braintrust.dev/support-agent-tutorial) tutorial. You’ll use it to find a bug in conversation traces, verify a fix with evals, and monitor new conversations for regressions.
 
-Follow [Fix a support agent with Braintrust](https://docs.braintrust.dev/support-agent-tutorial) to find a problem with Patterns, have Loop propose a fix, compare the original and fixed code with evals, and monitor new conversations with online scoring.
+The sample is a Python support agent for a fictional online store. It answers questions about orders and products, handles refund requests, and escalates issues to a human support queue. Braintrust tracing is already configured.
 
 Orders, refunds, and tickets are simulated. Model calls are real and incur provider charges. The app includes an intentional defect for the tutorial and is not intended for production use.
 
